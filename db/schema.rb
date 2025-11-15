@@ -10,11 +10,15 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2025_11_14_223736) do
+ActiveRecord::Schema[8.1].define(version: 2025_11_15_222749) do
   create_table "users", force: :cascade do |t|
     t.datetime "created_at", null: false
+    t.text "dashboard_text"
     t.string "email", default: "", null: false
     t.string "encrypted_password", default: "", null: false
+    t.integer "failed_attempts"
+    t.datetime "locked_at"
+    t.text "profile_text"
     t.datetime "remember_created_at"
     t.datetime "reset_password_sent_at"
     t.string "reset_password_token"
